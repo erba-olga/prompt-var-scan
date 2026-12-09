@@ -1,0 +1,10 @@
+[project]
+name = 'prompt-var-scan'
+version = '0.1.0'
+description = 'Scan prompt files for declared and referenced template variables.'
+authors = [{ name = 'Lukas B.' }]
+requires-python = '>=3.11'
+dependencies = []
+
+[project.scripts]
+pvars = 'promptvars.cli:main'
